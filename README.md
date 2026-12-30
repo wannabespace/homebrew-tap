@@ -3,7 +3,8 @@
 Homebrew casks for [Wannabe Space](https://wannabespace.com)'s apps.
 
 ```sh
-brew install --cask wannabespace/tap/final
+brew tap wannabespace/tap
+brew install --cask final
 ```
 
 | Cask | App |
